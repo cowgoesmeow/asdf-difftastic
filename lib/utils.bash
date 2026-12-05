@@ -102,7 +102,7 @@ install_version() {
 
   arch="$(get_arch)"
   platform="$(get_platform)"
-  local release_file="difft-$arch-$platform.tar.gz"
+  local release_file="difft-$version-$arch-$platform.tar.gz"
 
   (
     mkdir -p "$install_path"
